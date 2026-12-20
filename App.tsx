@@ -1,54 +1,51 @@
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 
 export default function App() {
   return (
-    <View style={styles.screen}>
-      <View style={styles.card}>
-        <Text style={styles.tag}>MI PERFIL</Text>
-        <Text style={styles.name}>Gabriel Salinas</Text>
-        <Text style={styles.data}>Curso: Segundo BGU</Text>
-        <Text style={styles.data}>
-          Especialidad: Desarrollo de Software
-        </Text>
+    <View style={styles.container}>
+      <Text style={styles.title}>Presiona el boton w</Text>
+      <Text style={styles.description}>
+        Presiona para recibir un mensajote
+      </Text>
+      <View style={styles.buttonBox}>
+        <Button
+          title="SALUDAR"
+          color="#FFFFFF"
+          onPress={() => {
+            Alert.alert('Q más w', 'esta es mi app');
+          }}
+        />
       </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: {
+  container: {
     flex: 1,
     backgroundColor: '#E7DFF7',
     justifyContent: 'center',
     alignItems: 'center',
-    padding: 20,
+    padding: 22,
   },
-  card: {
-    width: '100%',
-    maxWidth: 340,
-    backgroundColor: '#C6B4EE',
-    padding: 24,
-    borderRadius: 18,
-    borderWidth: 1,
-    borderColor: '#A48AE0',
-    elevation: 4,
-  },
-  tag: {
-    color: '#7B5FD1',
-    fontSize: 13,
-    fontWeight: 'bold',
-    letterSpacing: 2,
-    marginBottom: 12,
-  },
-  name: {
-    color: '#4E2FB0',
+  title: {
     fontSize: 24,
     fontWeight: 'bold',
-    marginBottom: 16,
+    color: '#C6B4EE',
+    textAlign: 'center',
+    marginBottom: 10,
   },
-  data: {
-    color: '#3d2785',
+  description: {
     fontSize: 16,
-    marginBottom: 9,
+    color: '#A48AE0',
+    textAlign: 'center',
+    marginBottom: 22,
+  },
+  buttonBox: {
+    width: 220,
+    backgroundColor: '#7B5FD1',
+    borderRadius: 10,
+    padding: 3,
+    overflow: 'hidden',
   },
 });
