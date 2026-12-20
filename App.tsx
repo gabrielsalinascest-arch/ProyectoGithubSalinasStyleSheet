@@ -4,37 +4,37 @@ export default function App() {
   return (
     <View style={styles.screen}>
       <View style={styles.header}>
-        <Text style={styles.title}>UNIDAD EDUCATIVA TÉCNICO SALESIANO</Text>
-        <Text style={styles.subtitle}>¡Bienvenido!</Text>
+        <Text style={styles.title}>Mi agenda</Text>
+        <Text style={styles.subtitle}>Gabriel Salinas</Text>
       </View>
 
       <View style={styles.menu}>
         <View style={styles.buttonBox}>
           <Button
-            title="Oferta académica"
-            color="#FFFFFF"
+            title="Clases"
+            color="#353131"
             onPress={() =>
-              Alert.alert('Oferta académica', 'Aquí verás las carreras disponibles.')
+              Alert.alert('Clases del viernes', 'Matemáticas a las 8am y Programación a las 10am.')
             }
           />
         </View>
 
         <View style={styles.buttonBox}>
           <Button
-            title="Horarios"
-            color="#FFFFFF"
+            title="Actividades"
+            color="#222020"
             onPress={() =>
-              Alert.alert('Horarios', 'Aquí puedes consultar tus clases.')
+              Alert.alert('Actividades', 'Tarea de React Native para el viernes.')
             }
           />
         </View>
 
         <View style={styles.buttonBox}>
           <Button
-            title="Contacto"
-            color="#FFFFFF"
+            title="Recordatorios"
+            color="#332f2f"
             onPress={() =>
-              Alert.alert('Contacto', 'Escríbenos a contacto@institucion.edu')
+              Alert.alert('Recordatorios', 'No olvidar comprar café.')
             }
           />
         </View>
@@ -59,7 +59,7 @@ const styles = StyleSheet.create({
   },
   title: {
     color: '#FFF7F0',
-    fontSize: 20,
+    fontSize: 24,
     fontWeight: 'bold',
     textAlign: 'center',
   },
