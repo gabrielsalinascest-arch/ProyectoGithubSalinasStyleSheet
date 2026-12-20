@@ -2,50 +2,79 @@ import { View, Text, Button, Alert, StyleSheet } from 'react-native';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Presiona el boton w</Text>
-      <Text style={styles.description}>
-        Presiona para recibir un mensajote
-      </Text>
-      <View style={styles.buttonBox}>
-        <Button
-          title="SALUDAR"
-          color="#FFFFFF"
-          onPress={() => {
-            Alert.alert('Q más w', 'esta es mi app');
-          }}
-        />
+    <View style={styles.screen}>
+      <View style={styles.header}>
+        <Text style={styles.logo}>EDUAPP</Text>
+        <Text style={styles.subtitle}>Organiza tus cosos</Text>
+      </View>
+      <View style={styles.menu}>
+        <Text style={styles.menuTitle}>Menú principal</Text>
+        <View style={styles.buttonBox}>
+          <Button
+            title="Mis cursos"
+            color="#4E2FB0"
+            onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+          />
+        </View>
+        <View style={styles.buttonBox}>
+          <Button
+            title="Mis tareas"
+            color="#4E2FB0"
+            onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+          />
+        </View>
+        <View style={styles.buttonBox}>
+          <Button
+            title="Perfil"
+            color="#4E2FB0"
+            onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+          />
+        </View>
       </View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  screen: {
     flex: 1,
     backgroundColor: '#E7DFF7',
+    padding: 20,
     justifyContent: 'center',
-    alignItems: 'center',
+  },
+  header: {
+    backgroundColor: '#C6B4EE',
     padding: 22,
+    borderRadius: 16,
+    marginBottom: 20,
   },
-  title: {
-    fontSize: 24,
+  logo: {
+    color: '#927dc5',
+    fontSize: 28,
     fontWeight: 'bold',
-    color: '#C6B4EE',
     textAlign: 'center',
-    marginBottom: 10,
   },
-  description: {
-    fontSize: 16,
-    color: '#A48AE0',
+  subtitle: {
+    color: '#7B5FD1,
     textAlign: 'center',
-    marginBottom: 22,
+    marginTop: 6,
+  },
+  menu: {
+    backgroundColor: '#C6B4EE',
+    padding: 20,
+    borderRadius: 16,
+    elevation: 3,
+  },
+  menuTitle: {
+    color: '#7B5FD1',
+    fontSize: 20,
+    fontWeight: 'bold',
+    marginBottom: 15,
   },
   buttonBox: {
-    width: 220,
-    backgroundColor: '#7B5FD1',
-    borderRadius: 10,
-    padding: 3,
+    backgroundColor: '#544486',
+    borderRadius: 9,
+    marginVertical: 6,
     overflow: 'hidden',
   },
 });
